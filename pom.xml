@@ -5,7 +5,7 @@
     <parent>
         <groupId>org.kiwiproject</groupId>
         <artifactId>kiwi-parent</artifactId>
-        <version>3.0.46</version>
+        <version>3.0.47</version>
     </parent>
 
     <artifactId>kiwi-libraries-bom</artifactId>
@@ -29,36 +29,36 @@
 
     <properties>
         <!-- Core libraries -->
-        <kiwi.version>5.4.1</kiwi.version>
-        <kiwi-beta.version>3.1.0</kiwi-beta.version>
-        <kiwi-test.version>4.3.0</kiwi-test.version>
-        <retrying-again.version>2.1.15</retrying-again.version>
+        <kiwi.version>5.5.0</kiwi.version>
+        <kiwi-beta.version>3.2.0</kiwi-beta.version>
+        <kiwi-test.version>4.4.0</kiwi-test.version>
+        <retrying-again.version>2.1.16</retrying-again.version>
 
         <!-- Dropwizard utilities and extensions -->
-        <dropwizard-activemq.version>0.9.0</dropwizard-activemq.version>
-        <dropwizard-application-errors.version>4.2.0</dropwizard-application-errors.version>
-        <dropwizard-client-poller.version>3.1.0</dropwizard-client-poller.version>
-        <dropwizard-config-providers.version>3.0.3</dropwizard-config-providers.version>
-        <dropwizard-consul.version>2.1.1</dropwizard-consul.version>
-        <dropwizard-curator.version>3.0.3</dropwizard-curator.version>
-        <dropwizard-dynamodb-leader-latch.version>0.2.0</dropwizard-dynamodb-leader-latch.version>
-        <dropwizard-elk-appender.version>3.0.3</dropwizard-elk-appender.version>
-        <dropwizard-jakarta-xml-ws.version>2.0.4</dropwizard-jakarta-xml-ws.version>
-        <dropwizard-leader-latch.version>3.0.3</dropwizard-leader-latch.version>
-        <dropwizard-mongo-migrations.version>3.0.3</dropwizard-mongo-migrations.version>
-        <dropwizard-postgres-leader-latch.version>0.2.0</dropwizard-postgres-leader-latch.version>
-        <dropwizard-service-utilities.version>5.3.0</dropwizard-service-utilities.version>
+        <dropwizard-activemq.version>0.9.1</dropwizard-activemq.version>
+        <dropwizard-application-errors.version>4.2.1</dropwizard-application-errors.version>
+        <dropwizard-client-poller.version>3.1.1</dropwizard-client-poller.version>
+        <dropwizard-config-providers.version>3.0.4</dropwizard-config-providers.version>
+        <dropwizard-consul.version>2.1.2</dropwizard-consul.version>
+        <dropwizard-curator.version>3.0.4</dropwizard-curator.version>
+        <dropwizard-dynamodb-leader-latch.version>0.2.1</dropwizard-dynamodb-leader-latch.version>
+        <dropwizard-elk-appender.version>3.0.4</dropwizard-elk-appender.version>
+        <dropwizard-jakarta-xml-ws.version>2.0.5</dropwizard-jakarta-xml-ws.version>
+        <dropwizard-leader-latch.version>3.0.4</dropwizard-leader-latch.version>
+        <dropwizard-mongo-migrations.version>3.0.4</dropwizard-mongo-migrations.version>
+        <dropwizard-postgres-leader-latch.version>0.2.1</dropwizard-postgres-leader-latch.version>
+        <dropwizard-service-utilities.version>5.3.1</dropwizard-service-utilities.version>
 
         <!-- Service discovery -->
-        <consul-client.version>1.12.2</consul-client.version>
-        <registry-aware-jersey-client.version>3.1.0</registry-aware-jersey-client.version>
-        <service-discovery-client.version>3.1.0</service-discovery-client.version>
+        <consul-client.version>1.12.3</consul-client.version>
+        <registry-aware-jersey-client.version>3.1.1</registry-aware-jersey-client.version>
+        <service-discovery-client.version>3.1.1</service-discovery-client.version>
 
         <!-- Utilities & others -->
-        <dynamic-properties-provider.version>3.0.3</dynamic-properties-provider.version>
-        <dynamodb-leader-latch.version>0.2.0</dynamodb-leader-latch.version>
-        <metrics-healthchecks-severity.version>3.1.0</metrics-healthchecks-severity.version>
-        <postgres-leader-latch.version>0.2.0</postgres-leader-latch.version>
+        <dynamic-properties-provider.version>3.0.4</dynamic-properties-provider.version>
+        <dynamodb-leader-latch.version>0.2.1</dynamodb-leader-latch.version>
+        <metrics-healthchecks-severity.version>3.1.1</metrics-healthchecks-severity.version>
+        <postgres-leader-latch.version>0.2.1</postgres-leader-latch.version>
 
         <!-- Sonar properties -->
         <sonar.projectKey>kiwiproject_kiwi-libraries-bom</sonar.projectKey>
