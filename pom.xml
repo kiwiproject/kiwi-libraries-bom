@@ -5,7 +5,7 @@
     <parent>
         <groupId>org.kiwiproject</groupId>
         <artifactId>kiwi-parent</artifactId>
-        <version>3.0.48</version>
+        <version>3.0.49</version>
     </parent>
 
     <artifactId>kiwi-libraries-bom</artifactId>
@@ -31,7 +31,7 @@
         <!-- Core libraries -->
         <kiwi.version>5.5.0</kiwi.version>
         <kiwi-beta.version>3.2.0</kiwi-beta.version>
-        <kiwi-test.version>4.4.0</kiwi-test.version>
+        <kiwi-test.version>4.4.1</kiwi-test.version>
         <retrying-again.version>2.1.16</retrying-again.version>
 
         <!-- Dropwizard utilities and extensions -->
@@ -48,7 +48,7 @@
         <dropwizard-leader-latch.version>3.0.4</dropwizard-leader-latch.version>
         <dropwizard-mongo-migrations.version>3.0.4</dropwizard-mongo-migrations.version>
         <dropwizard-postgres-leader-latch.version>0.2.1</dropwizard-postgres-leader-latch.version>
-        <dropwizard-service-utilities.version>5.3.1</dropwizard-service-utilities.version>
+        <dropwizard-service-utilities.version>5.4.0</dropwizard-service-utilities.version>
 
         <!-- Service discovery -->
         <consul-client.version>1.12.3</consul-client.version>
